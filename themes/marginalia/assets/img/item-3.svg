@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000">
+<rect width="800" height="1000" fill="#F0E6D4"/>
+<g transform="translate(250,170)">
+<rect x="0" y="0" width="300" height="460" rx="6" fill="#8C5A34"/>
+<rect x="0" y="0" width="26" height="460" rx="6" fill="#6B4324"/>
+<rect x="54" y="70" width="200" height="14" rx="7" fill="#F1E8D8" opacity="0.9"/>
+<rect x="54" y="104" width="150" height="10" rx="5" fill="#F1E8D8" opacity="0.7"/>
+<text x="54" y="210" font-family="serif" font-size="34" fill="#F1E8D8">أطلس الحجر</text>
+<rect x="54" y="380" width="90" height="8" rx="4" fill="#F1E8D8" opacity="0.6"/>
+<rect x="0" y="460" width="300" height="14" fill="#E4D7C0"/>
+</g>
+<text x="400" y="940" text-anchor="middle" font-family="sans-serif" font-size="22" letter-spacing="8" fill="#8A7A62">MARGINALIA</text>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000">
+<rect width="800" height="1000" fill="#E2EEE4"/>
+<circle cx="400" cy="470" r="300" fill="#FFFFFF" opacity="0.45"/>
+<g transform="translate(80,230) scale(1.05)">
+<g fill="none" stroke-linecap="round">
+<circle cx="150" cy="262" r="78" stroke="#1B1B1B" stroke-width="8"/>
+<circle cx="470" cy="262" r="78" stroke="#1B1B1B" stroke-width="8"/>
+<path d="M150 262 L272 262 L316 158 L210 158 Z" stroke="#2F6B4F" stroke-width="12" stroke-linejoin="round"/>
+<path d="M272 262 L330 132 L410 132" stroke="#2F6B4F" stroke-width="12" stroke-linejoin="round"/>
+<path d="M316 158 L410 158 L470 262" stroke="#2F6B4F" stroke-width="12" stroke-linejoin="round"/>
+<path d="M410 132 L440 108" stroke="#1B1B1B" stroke-width="10"/>
+<path d="M424 96 L468 96" stroke="#1B1B1B" stroke-width="10"/>
+<path d="M330 132 L318 108" stroke="#1B1B1B" stroke-width="10"/>
+<path d="M300 104 L336 104" stroke="#4A2E22" stroke-width="14"/>
+</g>
+
+</g>
+<text x="400" y="940" text-anchor="middle" font-family="sans-serif" font-size="24" letter-spacing="10" fill="#6E7F72">VÉLO</text>
+</svg>

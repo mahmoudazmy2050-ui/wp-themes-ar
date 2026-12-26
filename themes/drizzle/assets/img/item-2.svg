@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000">
+<rect width="800" height="1000" fill="#FBF1D2"/><circle cx="400" cy="470" r="290" fill="#FFFFFF" opacity="0.35"/>
+<g transform="translate(230,200) scale(1.1)">
+<path d="M78 44 L120 76 L162 44 L162 28 L78 28 Z" fill="#C79E0F"/>
+<path d="M78 44 C56 120 50 260 52 380 L188 380 C190 260 184 120 162 44 L120 76 Z" fill="#F5C518"/>
+<rect x="114" y="76" width="12" height="304" fill="#C79E0F"/>
+<circle cx="120" cy="140" r="4" fill="#C79E0F"/><circle cx="120" cy="200" r="4" fill="#C79E0F"/>
+
+</g><text x="400" y="940" text-anchor="middle" font-family="sans-serif" font-size="24" letter-spacing="10" fill="#6A7086">DRIZZLE</text></svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000">
+<rect width="800" height="1000" fill="#E7E1D2"/><circle cx="400" cy="470" r="290" fill="#FFFFFF" opacity="0.4"/>
+<g transform="translate(230,200) scale(1.1)">
+<path d="M78 44 L120 76 L162 44 L162 28 L78 28 Z" fill="#20335E"/>
+<path d="M78 44 C56 120 50 260 52 380 L188 380 C190 260 184 120 162 44 L120 76 Z" fill="#F7F3E8"/>
+<g fill="#20335E"><rect x="56" y="120" width="128" height="12"/><rect x="52" y="170" width="136" height="12"/><rect x="52" y="220" width="136" height="12"/><rect x="52" y="270" width="136" height="12"/><rect x="52" y="320" width="136" height="12"/></g>
+<rect x="114" y="76" width="12" height="304" fill="#20335E"/>
+</g><text x="400" y="940" text-anchor="middle" font-family="sans-serif" font-size="24" letter-spacing="10" fill="#6A7086">DRIZZLE</text></svg>

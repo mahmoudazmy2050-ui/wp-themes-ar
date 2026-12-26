@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 750" width="600" height="750">
+  <rect width="600" height="750" fill="#EFE0CE"/>
+  <circle cx="300" cy="380" r="178" fill="#DFC7A9" opacity=".5"/>
+  <rect x="150" y="300" width="300" height="230" rx="34" fill="#F7EFE3"/>
+  <rect x="150" y="300" width="300" height="52" rx="24" fill="#3E2A3F"/>
+  <rect x="186" y="376" width="228" height="118" rx="5" fill="#FBF3EA"/>
+  <text x="300" y="424" text-anchor="middle" font-family="Georgia,serif" font-size="30" fill="#3E2A3F">بْروم</text>
+  <line x1="238" y1="442" x2="362" y2="442" stroke="#D9C8AE"/>
+  <text x="300" y="472" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="11" letter-spacing="3" fill="#6E5C6B">MASQUE</text>
+  <ellipse cx="300" cy="556" rx="150" ry="16" fill="#3E2A3F" opacity=".12"/>
+</svg>

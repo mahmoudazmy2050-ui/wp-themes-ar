@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 750" width="600" height="750">
+  <defs>
+    <linearGradient id="jar" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#EFE3D2"/>
+      <stop offset="1" stop-color="#DCC7AE"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="750" fill="#F3D9C2"/>
+  <circle cx="300" cy="330" r="188" fill="#E7BFA0" opacity=".55"/>
+  <rect x="150" y="250" width="300" height="330" rx="26" fill="url(#jar)"/>
+  <rect x="150" y="250" width="300" height="42" rx="20" fill="#3E2A3F"/>
+  <rect x="186" y="336" width="228" height="176" rx="6" fill="#FBF3EA"/>
+  <text x="300" y="392" text-anchor="middle" font-family="Georgia,serif" font-size="34" fill="#3E2A3F">بْروم</text>
+  <line x1="230" y1="412" x2="370" y2="412" stroke="#D9C8AE"/>
+  <text x="300" y="448" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="12" fill="#6E5C6B" letter-spacing="3">BRUME</text>
+  <text x="300" y="486" text-anchor="middle" font-family="Georgia,serif" font-size="22" fill="#C97B4E">N°05</text>
+  <ellipse cx="300" cy="610" rx="150" ry="18" fill="#3E2A3F" opacity=".12"/>
+</svg>

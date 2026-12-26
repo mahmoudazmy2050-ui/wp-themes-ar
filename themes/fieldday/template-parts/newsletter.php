@@ -1,0 +1,11 @@
+<section class="newsletter">
+	<div class="news-inner">
+		<h2 class="news-title"><?php echo esc_html( fieldday_opt( 'news_title' ) ); ?></h2>
+		<p class="news-text"><?php echo esc_html( fieldday_opt( 'news_text' ) ); ?></p>
+		<form class="news-form" action="#" method="post">
+			<label class="screen-reader-text" for="news-email">الإيميل</label>
+			<input id="news-email" type="email" name="email" dir="ltr" placeholder="name@email.com" required>
+			<button class="btn btn-orange" type="submit">سجّلني</button>
+		</form>
+	</div>
+</section>

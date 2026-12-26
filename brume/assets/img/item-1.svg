@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 750" width="600" height="750">
+  <rect width="600" height="750" fill="#F3D9C2"/>
+  <circle cx="300" cy="340" r="180" fill="#E7BFA0" opacity=".5"/>
+  <rect x="240" y="150" width="120" height="60" rx="10" fill="#3E2A3F"/>
+  <rect x="268" y="208" width="64" height="40" fill="#8A4A22"/>
+  <path d="M225 248h150v300a40 40 0 0 1-40 40h-70a40 40 0 0 1-40-40z" fill="#B9743F"/>
+  <path d="M225 248h40v340h-10a30 30 0 0 1-30-30z" fill="#fff" opacity=".18"/>
+  <rect x="245" y="320" width="110" height="140" rx="5" fill="#FBF3EA"/>
+  <text x="300" y="368" text-anchor="middle" font-family="Georgia,serif" font-size="26" fill="#3E2A3F">بْروم</text>
+  <line x1="262" y1="386" x2="338" y2="386" stroke="#D9C8AE"/>
+  <text x="300" y="418" text-anchor="middle" font-family="Georgia,serif" font-size="22" fill="#C97B4E">N°05</text>
+  <ellipse cx="300" cy="620" rx="120" ry="16" fill="#3E2A3F" opacity=".12"/>
+</svg>

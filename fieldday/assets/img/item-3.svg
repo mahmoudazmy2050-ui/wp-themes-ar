@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 750" width="600" height="750">
+  <rect width="600" height="750" fill="#F2EDE4"/>
+  <circle cx="300" cy="380" r="210" fill="#DDD5C7" opacity=".65"/>
+  <path d="M300 140c26 0 44 8 54 22l108 52 26 92-64 18-20-38v286a24 24 0 0 1-24 24H224a24 24 0 0 1-24-24V286l-20 38-64-18 26-92 108-52c10-14 28-22 54-22z" fill="#EFEAE1" stroke="#C9C1B2" stroke-width="4"/>
+  <path d="M300 140c-26 0-44 8-54 22 16 12 34 18 54 18s38-6 54-18c-10-14-28-22-54-22z" fill="#E4DDD0" stroke="#C9C1B2" stroke-width="4"/>
+  <rect x="262" y="360" width="76" height="76" fill="none" stroke="#12120F" stroke-width="4"/>
+  <text x="300" y="360" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="16" letter-spacing="2" fill="#12120F" dy="-4">FD</text>
+</svg>

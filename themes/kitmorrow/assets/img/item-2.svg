@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000">
+<rect width="800" height="1000" fill="#FBE7DF"/>
+<circle cx="400" cy="470" r="300" fill="#FFF7F1" opacity="0.75"/>
+<g transform="translate(90,140) scale(1.02)">
+<path d="M172 152 C130 164 104 196 94 240 L62 500 C58 532 74 550 102 553 L148 557 C160 498 170 400 180 290 Z" fill="#E7D9C3"/>
+<path d="M448 152 C490 164 516 196 526 240 L558 500 C562 532 546 550 518 553 L472 557 C460 498 450 400 440 290 Z" fill="#E7D9C3"/>
+<path d="M170 150 C170 118 225 96 310 96 C395 96 450 118 450 150 L462 600 C463 630 444 648 414 648 L206 648 C176 648 157 630 158 600 Z" fill="#C0392B"/>
+<path d="M250 104 L310 200 L370 104 L370 82 L250 82 Z" fill="#FFF7F1"/>
+<rect x="302" y="200" width="16" height="416" fill="#FFF7F1"/>
+<rect x="176" y="620" width="268" height="30" fill="#FFF7F1"/>
+<rect x="92" y="518" width="60" height="34" rx="8" fill="#FFF7F1" transform="rotate(6 122 535)"/>
+<rect x="468" y="518" width="60" height="34" rx="8" fill="#FFF7F1" transform="rotate(-6 498 535)"/>
+<text x="228" y="344" text-anchor="middle" font-family="serif" font-weight="bold" font-size="104" fill="#ffffff" opacity="0.92">K</text>
+<text x="392" y="344" text-anchor="middle" font-family="serif" font-weight="bold" font-size="104" fill="#ffffff" opacity="0.92">M</text>
+<text x="310" y="492" text-anchor="middle" font-family="serif" font-weight="bold" font-size="46" letter-spacing="6" fill="#FFF7F1">KM</text>
+</g>
+<text x="400" y="930" text-anchor="middle" font-family="sans-serif" font-size="26" letter-spacing="8" fill="#8A6A62">KIT &amp; MORROW</text>
+</svg>

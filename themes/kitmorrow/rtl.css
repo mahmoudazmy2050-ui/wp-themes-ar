@@ -1,0 +1,4 @@
+/* Right-to-left refinements. The theme is RTL by design. */
+.nav-list, .menu, .site-nav ul { margin: 0; padding: 0; list-style: none; }
+.prose ul, .prose ol { padding-inline-start: 1.4em; }
+.prose blockquote { border-inline-start: 3px solid currentColor; padding-inline-start: 1rem; }

@@ -8,21 +8,31 @@
 :root{--ink:#141310;--bone:#F4F0E8;--line:rgba(20,19,16,.15);--accent:#C8552B}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bone);color:var(--ink);font-family:system-ui,"Segoe UI",Tahoma,sans-serif;line-height:1.7}
-.wrap{max-width:1040px;margin:0 auto;padding:clamp(2rem,6vw,4.5rem) 1.2rem}
+.wrap{max-width:1060px;margin:0 auto;padding:clamp(2rem,6vw,4.5rem) 1.2rem}
 header{border-bottom:1px solid var(--line);padding-bottom:1.4rem;margin-bottom:2.4rem}
 h1{font-size:clamp(1.8rem,4vw,2.8rem);margin:0 0 .5rem;line-height:1.15}
 p{margin:0;color:#5A554B}
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem}
 .card{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
-.card img{width:100%;display:block;aspect-ratio:4/3;object-fit:cover;border-bottom:1px solid var(--line)}
+.card img{width:100%;display:block;aspect-ratio:4/3;object-fit:cover;object-position:top;border-bottom:1px solid var(--line)}
 .card-body{padding:1.1rem 1.2rem 1.3rem}
-.card h2{margin:0 0 .3rem;font-size:1.2rem}
+.eyebrow{font-size:.66rem;letter-spacing:.2em;color:#8A8375;margin-bottom:.35rem}
+.card h2{margin:0 0 .3rem;font-size:1.15rem}
 .card p{font-size:.9rem;margin-bottom:.9rem}
 .links{display:flex;gap:.6rem;flex-wrap:wrap}
 a.btn{display:inline-block;border:1px solid var(--ink);border-radius:999px;padding:.45rem .95rem;font-size:.82rem;text-decoration:none;color:var(--ink)}
 a.btn.primary{background:var(--ink);color:var(--bone)}
+.status{margin-top:3rem}
+.status h2{font-size:1.1rem;margin:0 0 1rem}
+.status ol{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.status li{display:grid;grid-template-columns:2.4rem 1.4fr 1fr auto;gap:.6rem;align-items:baseline;padding:.6rem 0;border-bottom:1px solid var(--line);font-size:.9rem}
+.status .n{color:#9A9284;font-variant-numeric:tabular-nums}
+.status .nm em{font-style:normal;color:#8A8375;font-size:.78rem;letter-spacing:.08em}
+.status .kd{color:#6B6558;font-size:.82rem}
+.status .st{font-size:.76rem;border:1px solid var(--line);border-radius:999px;padding:.1rem .6rem;color:#6B6558}
+.status li.is-done .st{background:var(--ink);color:var(--bone);border-color:var(--ink)}
 footer{margin-top:2.6rem;border-top:1px solid var(--line);padding-top:1.2rem;font-size:.8rem;color:#6B6558}
-@media(max-width:720px){.grid{grid-template-columns:1fr}}
+@media(max-width:720px){.grid{grid-template-columns:1fr}.status li{grid-template-columns:2rem 1fr auto}.status .kd{display:none}}
 </style>
 </head>
 <body>
@@ -30,14 +40,15 @@ footer{margin-top:2.6rem;border-top:1px solid var(--line);padding-top:1.2rem;fon
 <header>
 	<p style="letter-spacing:.24em;font-size:.7rem;margin-bottom:.6rem">WORDPRESS THEMES · عربي RTL</p>
 	<h1>قوالب ووردبريس من ريل الـ12</h1>
-	<p>نسخة معاينة من أول قالبين: كل واحد بهوية اللي في الريل، عربي RTL، من غير إضافات. تحميل ZIP يتركب على ووردبريس نظيف من المظهر ← القوالب ← أضف جديد.</p>
+	<p>4 من ١٢ خلصوا. كل قالب بهوية اللي في الريل، عربي RTL، من غير إضافات. تحميل ZIP يتركب على ووردبريس نظيف من المظهر ← القوالب ← أضف جديد، وأول تفعيل بينشئ منتجات تجريبية.</p>
 </header>
 <div class="grid">
 	<article class="card">
 		<img src="themes/brume/screenshot.png" alt="قالب بْروم">
 		<div class="card-body">
+			<p class="eyebrow">BRUME · عناية بالبشرة</p>
 			<h2>بْروم — عناية بالبشرة</h2>
-			<p>قوس كبير ومنتج واحد، سويتشات درجات بتغيّر لون القوس، مكوّنات، روتين تلات دقايق، وشبكة منتجات.</p>
+			<p>قوس كبير ومنتج واحد، سويتشات درجات بتغيّر لون القوس، مكوّنات، روتين، وشبكة منتجات.</p>
 			<div class="links">
 				<a class="btn primary" href="brume/">معاينة</a>
 				<a class="btn" href="themes/brume.zip">تحميل ZIP</a>
@@ -48,6 +59,7 @@ footer{margin-top:2.6rem;border-top:1px solid var(--line);padding-top:1.2rem;fon
 	<article class="card">
 		<img src="themes/fieldday/screenshot.png" alt="قالب فيلد داي">
 		<div class="card-body">
+			<p class="eyebrow">FIELD DAY · ستريت وير</p>
 			<h2>فيلد داي — ستريت وير</h2>
 			<p>كلمة عملاقة مليانة ألوان، درُوب بعدّاد حقيقي، لوك بوك مقسّم، وتقييمات متحركة.</p>
 			<div class="links">
@@ -57,8 +69,51 @@ footer{margin-top:2.6rem;border-top:1px solid var(--line);padding-top:1.2rem;fon
 			</div>
 		</div>
 	</article>
+	<article class="card">
+		<img src="themes/kitmorrow/screenshot.png" alt="قالب كِت آند مورو">
+		<div class="card-body">
+			<p class="eyebrow">KIT &amp; MORROW · تفصيل جاكيتات</p>
+			<h2>كِت آند مورو — تفصيل جاكيتات</h2>
+			<p>كونفيجيوراتور جاكيت شغال: لون الجسم والأكمام والحروف، وبتشوف الشكل قبل ما تطلب.</p>
+			<div class="links">
+				<a class="btn primary" href="kitmorrow/">معاينة</a>
+				<a class="btn" href="themes/kitmorrow.zip">تحميل ZIP</a>
+				<a class="btn" href="themes/kitmorrow/">ملفات القالب</a>
+			</div>
+		</div>
+	</article>
+	<article class="card">
+		<img src="themes/mitti/screenshot.png" alt="قالب مِتّي">
+		<div class="card-body">
+			<p class="eyebrow">MITTI · بقالة</p>
+			<h2>مِتّي — بقالة</h2>
+			<p>كلمة عملاقة في الخلفية وبرطمان بيتغيّر طعمه ولونه، رف منتجات، ومزايا المتجر.</p>
+			<div class="links">
+				<a class="btn primary" href="mitti/">معاينة</a>
+				<a class="btn" href="themes/mitti.zip">تحميل ZIP</a>
+				<a class="btn" href="themes/mitti/">ملفات القالب</a>
+			</div>
+		</div>
+	</article>
 </div>
-<footer>الصور والرسومات كلها من عندنا (SVG). الخطوط: Almarai وAmiri وReem Kufi — رخصة SIL OFL. القالبين لسه في انتظار موافقة الشكل قبل التمانية الباقيين.</footer>
+<section class="status">
+	<h2>حالة الـ١٢</h2>
+	<ol>
+		<li class="is-done"><span class="n">01</span><span class="nm">بْروم <em>BRUME</em></span><span class="kd">عناية بالبشرة</span><span class="st">خلص</span></li>
+		<li class="is-done"><span class="n">02</span><span class="nm">فيلد داي <em>FIELD DAY</em></span><span class="kd">ستريت وير</span><span class="st">خلص</span></li>
+		<li class="is-done"><span class="n">03</span><span class="nm">كِت آند مورو <em>KIT &amp; MORROW</em></span><span class="kd">تفصيل جاكيتات</span><span class="st">خلص</span></li>
+		<li class="is-done"><span class="n">04</span><span class="nm">مِتّي <em>MITTI</em></span><span class="kd">بقالة</span><span class="st">خلص</span></li>
+		<li class=""><span class="n">05</span><span class="nm">تافت <em>TUFT</em></span><span class="kd">هدوم أطفال</span><span class="st">لسه</span></li>
+		<li class=""><span class="n">06</span><span class="nm">أُتساف <em>UTSAV</em></span><span class="kd">هدوم مناسبات</span><span class="st">لسه</span></li>
+		<li class=""><span class="n">07</span><span class="nm">هيل <em>HALE</em></span><span class="kd">ستاند هدوم</span><span class="st">لسه</span></li>
+		<li class=""><span class="n">08</span><span class="nm">رِفت <em>RIFT</em></span><span class="kd">جواكت</span><span class="st">لسه</span></li>
+		<li class=""><span class="n">09</span><span class="nm">درِزل <em>DRIZZLE</em></span><span class="kd">معاطف مطر</span><span class="st">لسه</span></li>
+		<li class=""><span class="n">10</span><span class="nm">ڤيلو <em>VÉLO</em></span><span class="kd">عجل</span><span class="st">لسه</span></li>
+		<li class=""><span class="n">11</span><span class="nm">مارجيناليا <em>MARGINALIA</em></span><span class="kd">كتب</span><span class="st">لسه</span></li>
+		<li class=""><span class="n">12</span><span class="nm">سايد بي <em>SIDE B</em></span><span class="kd">أسطوانات</span><span class="st">لسه</span></li>
+	</ol>
+</section>
+<footer>مفيش أي أصل متاخد من المتجر الأصلي — كل الصور SVG مرسومة من الصفر، والخطوط OFL متضمّنة. صفحة الحالة الكاملة في <a href="README.md">README</a>.</footer>
 </div>
 </body>
 </html>

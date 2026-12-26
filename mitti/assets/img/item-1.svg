@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000">
+<rect width="800" height="1000" fill="#F8E7D2"/>
+<circle cx="400" cy="500" r="300" fill="#FFFFFF" opacity="0.5"/>
+<g transform="translate(190,190) scale(1.05)">
+<rect x="118" y="52" width="184" height="46" rx="14" fill="#3A3430"/>
+<rect x="132" y="86" width="156" height="18" rx="8" fill="#574E47"/>
+<path d="M96 130 C96 112 112 100 132 100 L288 100 C308 100 324 112 324 130 L324 470 C324 502 300 524 268 524 L152 524 C120 524 96 502 96 470 Z" fill="#ffffff" opacity="0.55" stroke="rgba(33,29,26,0.14)" stroke-width="2"/>
+<path d="M112 200 L308 200 L308 462 C308 486 292 502 268 502 L152 502 C128 502 112 486 112 462 Z" fill="#E39B2E"/>
+<rect x="130" y="250" width="160" height="180" rx="8" fill="#FBF5EC" stroke="rgba(33,29,26,0.1)"/>
+<text x="210" y="306" text-anchor="middle" font-family="serif" font-weight="bold" font-size="34" fill="#211D1A">مِتّي</text>
+<text x="210" y="348" text-anchor="middle" font-family="serif" font-weight="bold" font-size="23" fill="#211D1A">عسل الغابة</text>
+<text x="210" y="392" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#5B544C">٣٥٠ جرام</text>
+<circle cx="210" cy="420" r="9" fill="#E39B2E"/>
+</g>
+<text x="400" y="930" text-anchor="middle" font-family="sans-serif" font-size="26" letter-spacing="8" fill="#8A7A6A">MITTI</text>
+</svg>

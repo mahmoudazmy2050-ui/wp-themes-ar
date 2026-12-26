@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000">
+<rect width="800" height="1000" fill="#0F1210"/>
+<g transform="translate(190,200) scale(1.05)">
+<path d="M120 60 C86 84 74 140 70 220 L104 226 C108 156 116 108 132 84 Z" fill="#171B14"/>
+<path d="M300 60 C334 84 346 140 350 220 L316 226 C312 156 304 108 288 84 Z" fill="#171B14"/>
+<path d="M120 60 L210 108 L300 60 L300 36 L120 36 Z" fill="#171B14"/>
+<path d="M120 60 C104 150 100 320 102 520 L318 520 C320 320 316 150 300 60 L210 108 Z" fill="#22271F"/>
+<rect x="203" y="108" width="14" height="412" fill="#171B14"/>
+<rect x="196" y="112" width="8" height="404" fill="#B9BDB4" opacity="0.55"/>
+<rect x="150" y="320" width="30" height="26" fill="#171B14"/><rect x="240" y="320" width="30" height="26" fill="#171B14"/>
+</g><text x="400" y="940" text-anchor="middle" font-family="sans-serif" font-size="24" letter-spacing="10" fill="#6E7466">RIFT</text></svg>

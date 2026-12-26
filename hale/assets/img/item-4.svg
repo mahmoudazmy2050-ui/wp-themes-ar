@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000">
+<rect width="800" height="1000" fill="#F0EAE0"/><circle cx="400" cy="470" r="300" fill="#FFFFFF" opacity="0.5"/>
+<g transform="translate(250,220) scale(1.1)">
+<path d="M60 60 L120 96 L180 60 L180 42 L60 42 Z" fill="#33506A"/>
+<path d="M60 60 C34 78 26 122 24 184 L48 188 C50 132 56 94 68 70 Z" fill="#4A6A88" opacity="0.92"/><path d="M180 60 C206 78 214 122 216 184 L192 188 C190 132 184 94 172 70 Z" fill="#4A6A88" opacity="0.92"/><path d="M60 60 C46 130 44 220 46 280 L194 280 C196 220 194 130 180 60 L120 96 Z" fill="#4A6A88"/>
+<rect x="114" y="96" width="12" height="184" fill="#33506A"/>
+<rect x="66" y="150" width="30" height="26" fill="#33506A"/><rect x="144" y="150" width="30" height="26" fill="#33506A"/>
+</g><text x="400" y="940" text-anchor="middle" font-family="sans-serif" font-size="24" letter-spacing="8" fill="#8E8474">HALE</text></svg>

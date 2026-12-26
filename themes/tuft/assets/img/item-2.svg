@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000">
+<rect width="800" height="1000" fill="#FBEDF0"/><circle cx="400" cy="480" r="290" fill="#FFFFFF" opacity="0.55"/>
+<g transform="translate(250,210)">
+<path d="M120 60 L150 84 L180 60 L172 40 L128 40 Z" fill="#EBB2BC"/>
+<path d="M120 60 C108 110 104 160 104 220 L196 220 C196 160 192 110 180 60 L150 84 Z" fill="#F7D7DD"/>
+<path d="M104 220 L196 220 C220 290 240 390 252 460 L48 460 C60 390 80 290 104 220 Z" fill="#F3C6CE"/><path d="M104 220 L196 220 L196 232 L104 232 Z" fill="#EBB2BC"/>
+<path d="M104 220 L196 220 L196 230 L104 230 Z" fill="#EBB2BC"/>
+<path d="M140 240 L160 240 L160 450 L140 450 Z" fill="#FBEDF0" opacity="0.55"/>
+</g><text x="400" y="940" text-anchor="middle" font-family="sans-serif" font-size="24" letter-spacing="8" fill="#9A8F80">TUFT</text></svg>

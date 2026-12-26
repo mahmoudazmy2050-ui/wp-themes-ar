@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000">
+<rect width="800" height="1000" fill="#F7E6E4"/><circle cx="400" cy="470" r="290" fill="#FFFFFF" opacity="0.5"/>
+<g transform="translate(210,240)">
+<path d="M0 60 C120 20 260 40 380 90 L380 360 C260 320 120 300 0 330 Z" fill="#8A2A3B"/>
+<path d="M0 90 C120 50 260 70 380 120" fill="none" stroke="#C9A227" stroke-width="4"/>
+<path d="M0 300 C120 262 260 282 380 330" fill="none" stroke="#C9A227" stroke-width="4"/>
+<g fill="#C9A227"><circle cx="70" cy="180" r="5"/><circle cx="130" cy="196" r="5"/><circle cx="190" cy="188" r="5"/><circle cx="250" cy="200" r="5"/><circle cx="310" cy="210" r="5"/></g>
+<g fill="#E9A6A0"><circle cx="100" cy="240" r="4"/><circle cx="160" cy="250" r="4"/><circle cx="220" cy="244" r="4"/><circle cx="280" cy="256" r="4"/></g>
+</g><text x="400" y="940" text-anchor="middle" font-family="sans-serif" font-size="24" letter-spacing="8" fill="#9A8578">UTSAV</text></svg>

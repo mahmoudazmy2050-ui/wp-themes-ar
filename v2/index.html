@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>قوالب ووردبريس سينمائية — النسخة ٢</title>
+<style>
+  :root{--paper:#F6F1E8;--ink:#171512;--muted:#6b665e;--line:rgba(23,21,18,.14);--accent:#C97B4E}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--paper);color:var(--ink);font-family:"Almarai",system-ui,Tahoma,sans-serif;line-height:1.7}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1200px;margin:0 auto;padding:clamp(1.2rem,4vw,3rem)}
+  header{padding:clamp(2.4rem,7vh,5rem) 0 1rem}
+  h1{font-size:clamp(1.9rem,5vw,3.4rem);margin:0 0 .6rem;line-height:1.2}
+  .lead{color:var(--muted);max-width:60ch}
+  .grid{display:grid;gap:clamp(1rem,2.4vw,1.8rem);grid-template-columns:repeat(auto-fit,minmax(280px,1fr));margin-top:2rem}
+  .card{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#fff;display:flex;flex-direction:column}
+  .card img{width:100%;aspect-ratio:16/10;object-fit:cover;display:block;border-bottom:1px solid var(--line)}
+  .card-body{padding:1.1rem 1.2rem 1.3rem}
+  .card h2{font-size:1.15rem;margin:0 0 .3rem}
+  .card p{margin:0 0 .9rem;color:var(--muted);font-size:.9rem}
+  .links{display:flex;gap:.6rem;flex-wrap:wrap}
+  .btn{display:inline-block;padding:.55rem .95rem;border-radius:999px;border:1px solid var(--ink);font-size:.82rem;font-weight:700}
+  .btn.solid{background:var(--ink);color:var(--paper)}
+  .note{margin-top:2.4rem;padding:1rem 1.2rem;border:1px solid var(--line);border-radius:12px;color:var(--muted);font-size:.88rem}
+  ul{margin:.4rem 0 0;padding-inline-start:1.1rem}
+  code{background:rgba(23,21,18,.06);padding:.1rem .35rem;border-radius:4px;font-size:.85em}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>قوالب ووردبريس — النسخة السينمائية ٢</h1>
+    <p class="lead">إعادة بناء لثلاثة من قوالب الريل، المرة دي بهيرو سينمائي حقيقي وحركة سكرول في كل سكشن: Lenis + GSAP ScrollTrigger مضمّنين جوه القالب، منتجات من لوحة التحكم، وموبايل كامل. النسخة القديمة (١٢ قالب) لسه موجودة على <a href="../">الرئيسية</a>.</p>
+  </header>
+
+  <div class="grid">
+    <article class="card">
+      <img src="https://mahmoudazmy2050-ui.github.io/wp-themes-ar/brume/assets/img/hero-bottle.jpg" alt="بْروم">
+      <div class="card-body">
+        <h2>بْروم — عناية بالبشرة</h2>
+        <p>هيرو مثبّت بخلفية WebGL، شريط مكوّنات أفقي، روتين بسكرول مربوط، ومقارنة ملمس بالسحب.</p>
+        <div class="links"><a class="btn solid" href="preview-brume.html">معاينة مباشرة</a><a class="btn" href="themes/brume.zip">تحميل ZIP</a></div>
+      </div>
+    </article>
+
+    <article class="card">
+      <img src="https://mahmoudazmy2050-ui.github.io/wp-themes-ar/fieldday/assets/img/hero.jpg" alt="فيلد داي">
+      <div class="card-body">
+        <h2>فيلد داي — ستريت وير</h2>
+        <p>هيرو بكلمة عملاقة وصورة بتتفتح بالسكرول، عدّاد دروب شغّال، لوك بوك أفقي مثبّت، وبانلات clip-path.</p>
+        <div class="links"><a class="btn solid" href="preview-fieldday.html">معاينة مباشرة</a><a class="btn" href="themes/fieldday.zip">تحميل ZIP</a></div>
+      </div>
+    </article>
+
+    <article class="card">
+      <img src="https://mahmoudazmy2050-ui.github.io/wp-themes-ar/drizzle/assets/img/hero.jpg" alt="دِرِزل">
+      <div class="card-body">
+        <h2>دِرِزل — معاطف مطر</h2>
+        <p>هيرو ليلي بمطر على كانفس، اختبار مطر بعدّاد ضغط، تلات ألوان بتغيّر هوية الصفحة، وماكرو للقماش.</p>
+        <div class="links"><a class="btn solid" href="preview-drizzle.html">معاينة مباشرة</a><a class="btn" href="themes/drizzle.zip">تحميل ZIP</a></div>
+      </div>
+    </article>
+  </div>
+
+  <div class="note">
+    <strong>التركيب:</strong> المظهر ← القوالب ← أضف جديد ← ارفع ZIP ← تفعيل. أول تفعيل بينشئ منتجات تجريبية بصورها، وكل نصوص الصفحة الرئيسية من المظهر ← تخصيص. مفيش أي إضافة مطلوبة.
+    <ul>
+      <li>كل قالب فيه <code>assets/js/vendor/</code> (GSAP + ScrollTrigger + Lenis) — مفيش CDN.</li>
+      <li>المنتجات من لوحة التحكم → المنتجات (عنوان، سعر، سطر قصير، شارة، صورة).</li>
+      <li>الخطوط OFL متضمّنة، والصور المولّدة خاصة بالقالب.</li>
+    </ul>
+  </div>
+</div>
+</body>
+</html>
